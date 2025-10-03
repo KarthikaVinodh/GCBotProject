@@ -5,7 +5,7 @@ buildscript {
         compileSdkVersion = 34
         targetSdkVersion = 34
         ndkVersion = "26.1.10909125"
-        kotlinVersion = "1.9.25"
+        kotlinVersion = "1.9.22"
     }
     repositories {
         google()
@@ -15,6 +15,14 @@ buildscript {
         classpath("com.android.tools.build:gradle")
         classpath("com.facebook.react:react-native-gradle-plugin")
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+    }
+}
+
+allprojects {  
+    repositories{  
+        maven { url 'https://www.jitpack.io' }
+        maven { url 'https://maven.zohodl.com/'} 
+        maven { url 'https://downloads.zohocdn.com/wmslibrary' } 
     }
 }
 
