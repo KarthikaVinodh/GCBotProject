@@ -10,10 +10,9 @@
     "test": "jest"
   },
   "dependencies": {
-    "@zohocorp/zohodesk-portal-apikit": "^3.3.1",
-    "@zohocorp/zohodesk-portal-chatkit": "^3.3.1",
-    "@zohocorp/zohodesk-portal-configuration": "^3.3.1",
-    "@zohocorp/zohodesk-portal-core": "^3.3.1",
+    "@zohocorp/zohodesk-portal-apikit": "^3.4.1",
+    "@zohocorp/zohodesk-portal-chatkit": "^3.4.1",
+    "@zohocorp/zohodesk-portal-configuration": "^3.4.1",
     "react": "18.3.1",
     "react-native": "0.75.5"
   },

@@ -2053,25 +2053,20 @@
   resolved "https://registry.yarnpkg.com/@ungap/structured-clone/-/structured-clone-1.3.0.tgz#d06bbb384ebcf6c505fde1c3d0ed4ddffe0aaff8"
   integrity sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==
 
-"@zohocorp/zohodesk-portal-apikit@^3.3.1":
-  version "3.3.1"
-  resolved "https://registry.yarnpkg.com/@zohocorp/zohodesk-portal-apikit/-/zohodesk-portal-apikit-3.3.1.tgz#c841e45a53d62c00453e7bebf90c04d471c2864e"
-  integrity sha512-PGtAePYnaAhTlSxM3HtVmyBtjnF+7VhscujtGvV8npJqu0JvxlGfBevc5QUwY++fe+E1ORxPBddaiCBqlvigDg==
+"@zohocorp/zohodesk-portal-apikit@^3.4.1":
+  version "3.4.1"
+  resolved "https://registry.yarnpkg.com/@zohocorp/zohodesk-portal-apikit/-/zohodesk-portal-apikit-3.4.1.tgz#072bcbc1cb3d6c16633bfc3154ef21b2fe24e540"
+  integrity sha512-LitZHcz6SVbayetHoPNjfY43J191jCaEYYywqReXpWkJuIRwXvA0qSWbYc0/ej7Z9I+pq6GAtcynfWiJOe7X3g==
 
-"@zohocorp/zohodesk-portal-chatkit@^3.3.1":
-  version "3.3.1"
-  resolved "https://registry.yarnpkg.com/@zohocorp/zohodesk-portal-chatkit/-/zohodesk-portal-chatkit-3.3.1.tgz#fabde475be8f20fab1fd1c79c9573dea98db1d22"
-  integrity sha512-qismKdus/eiS3IzJpISeNfw7axkAEWZc07v9aLN6QZ7iyOm/kuP8Y3ssF1sJUre+YoQCqf78o2mgeIjDEi/BiQ==
+"@zohocorp/zohodesk-portal-chatkit@^3.4.1":
+  version "3.4.1"
+  resolved "https://registry.yarnpkg.com/@zohocorp/zohodesk-portal-chatkit/-/zohodesk-portal-chatkit-3.4.1.tgz#d7a16a5dfdfb83d2fafb414e9deac9cd0f85ca7c"
+  integrity sha512-MqmEGb84xnRWeZM/usDC+EtiG0jhL1355RF1ekRhMh6z+n38DNiJc8PNxSvx7YADpTb4LEbKI8J3MyrlXMjAMA==
 
-"@zohocorp/zohodesk-portal-configuration@^3.3.1":
-  version "3.3.1"
-  resolved "https://registry.yarnpkg.com/@zohocorp/zohodesk-portal-configuration/-/zohodesk-portal-configuration-3.3.1.tgz#fb5cbe1a6d484510528575f696a29502994ce151"
-  integrity sha512-VQoRuj5/0HlsnXQfI0KdP+Qc5uLaFFbTlyVQBS+TIcBqZE464ay1I9iFcTZ8zav3zQzV03FZJWug0mI1mnSphA==
-
-"@zohocorp/zohodesk-portal-core@^3.3.1":
-  version "3.3.1"
-  resolved "https://registry.yarnpkg.com/@zohocorp/zohodesk-portal-core/-/zohodesk-portal-core-3.3.1.tgz#8ee33a90bd431e65dbd05ba20bb38529f72dc378"
-  integrity sha512-6GEce7HYZbqYUoTBaAfVovTxToMJnCmFcbb3Cu/0w1Bh8mqid8D/ie4beqEKPK7Zu1F0hXA4sBy9u9LsvO3rPw==
+"@zohocorp/zohodesk-portal-configuration@^3.4.1":
+  version "3.4.1"
+  resolved "https://registry.yarnpkg.com/@zohocorp/zohodesk-portal-configuration/-/zohodesk-portal-configuration-3.4.1.tgz#40d353eeba7f026056a0cb7d47e224082d76a3bb"
+  integrity sha512-MdIIFqyrD0m1yBHkbz/DPklYB/vWpEuYitMexSuLbxjSVGiBwFd+WlBNglGcGEB9GvJG4WAdxP4LHNdN6eWwTQ==
 
 abort-controller@^3.0.0:
   version "3.0.0"
